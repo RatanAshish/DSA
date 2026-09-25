@@ -57,5 +57,5 @@ private void addProduct(List<Set<String>> parts, Set<String> result){
         current= next;
     }
     result.addAll(current);
-}
+  }
 }
