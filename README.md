@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0090-subsets-ii](https://github.com/RatanAshish/DSA/tree/master/0090-subsets-ii) |
 | [0216-combination-sum-iii](https://github.com/RatanAshish/DSA/tree/master/0216-combination-sum-iii) |
 | [0494-target-sum](https://github.com/RatanAshish/DSA/tree/master/0494-target-sum) |
+| [0518-coin-change-ii](https://github.com/RatanAshish/DSA/tree/master/0518-coin-change-ii) |
 | [0540-single-element-in-a-sorted-array](https://github.com/RatanAshish/DSA/tree/master/0540-single-element-in-a-sorted-array) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/RatanAshish/DSA/tree/master/0852-peak-index-in-a-mountain-array) |
 | [1049-last-stone-weight-ii](https://github.com/RatanAshish/DSA/tree/master/1049-last-stone-weight-ii) |
@@ -55,11 +56,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0494-target-sum](https://github.com/RatanAshish/DSA/tree/master/0494-target-sum) |
+| [0518-coin-change-ii](https://github.com/RatanAshish/DSA/tree/master/0518-coin-change-ii) |
 | [1049-last-stone-weight-ii](https://github.com/RatanAshish/DSA/tree/master/1049-last-stone-weight-ii) |
 ## Knapsack Problem
 |  |
 | ------- |
 | [0494-target-sum](https://github.com/RatanAshish/DSA/tree/master/0494-target-sum) |
+| [0518-coin-change-ii](https://github.com/RatanAshish/DSA/tree/master/0518-coin-change-ii) |
 | [1049-last-stone-weight-ii](https://github.com/RatanAshish/DSA/tree/master/1049-last-stone-weight-ii) |
 ## 0-1 Knapsack
 |  |
@@ -94,4 +97,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/RatanAshish/DSA/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0518-coin-change-ii](https://github.com/RatanAshish/DSA/tree/master/0518-coin-change-ii) |
 <!---LeetCode Topics End-->
