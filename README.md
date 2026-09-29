@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/RatanAshish/DSA/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/RatanAshish/DSA/tree/master/0090-subsets-ii) |
 | [0216-combination-sum-iii](https://github.com/RatanAshish/DSA/tree/master/0216-combination-sum-iii) |
+| [0322-coin-change](https://github.com/RatanAshish/DSA/tree/master/0322-coin-change) |
 | [0494-target-sum](https://github.com/RatanAshish/DSA/tree/master/0494-target-sum) |
 | [0518-coin-change-ii](https://github.com/RatanAshish/DSA/tree/master/0518-coin-change-ii) |
 | [0540-single-element-in-a-sorted-array](https://github.com/RatanAshish/DSA/tree/master/0540-single-element-in-a-sorted-array) |
@@ -55,12 +56,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/RatanAshish/DSA/tree/master/0322-coin-change) |
 | [0494-target-sum](https://github.com/RatanAshish/DSA/tree/master/0494-target-sum) |
 | [0518-coin-change-ii](https://github.com/RatanAshish/DSA/tree/master/0518-coin-change-ii) |
 | [1049-last-stone-weight-ii](https://github.com/RatanAshish/DSA/tree/master/1049-last-stone-weight-ii) |
 ## Knapsack Problem
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/RatanAshish/DSA/tree/master/0322-coin-change) |
 | [0494-target-sum](https://github.com/RatanAshish/DSA/tree/master/0494-target-sum) |
 | [0518-coin-change-ii](https://github.com/RatanAshish/DSA/tree/master/0518-coin-change-ii) |
 | [1049-last-stone-weight-ii](https://github.com/RatanAshish/DSA/tree/master/1049-last-stone-weight-ii) |
@@ -90,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/RatanAshish/DSA/tree/master/0322-coin-change) |
 | [1096-brace-expansion-ii](https://github.com/RatanAshish/DSA/tree/master/1096-brace-expansion-ii) |
 ## Sorting
 |  |
@@ -103,5 +107,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Complete Knapsack
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/RatanAshish/DSA/tree/master/0322-coin-change) |
 | [0518-coin-change-ii](https://github.com/RatanAshish/DSA/tree/master/0518-coin-change-ii) |
 <!---LeetCode Topics End-->
