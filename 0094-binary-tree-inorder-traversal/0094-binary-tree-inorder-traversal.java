@@ -15,7 +15,7 @@
  */
 class Solution {
     public List<Integer> inorderTraversal(TreeNode root) {
-        List<Integer> inorder = new ArrayList<>();
+        List<Integer> inorder = new ArrayList<Integer>();
         Stack<TreeNode> stack= new Stack<TreeNode>();
         TreeNode node= root;
         while(true){
