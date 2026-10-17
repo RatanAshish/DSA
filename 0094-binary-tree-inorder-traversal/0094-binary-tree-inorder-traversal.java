@@ -15,16 +15,35 @@
  */
 class Solution {
     public List<Integer> inorderTraversal(TreeNode root) {
-        List<Integer> ans = new ArrayList<>();
-        inorder(root, ans);
-        return ans;
-    }
-    void inorder(TreeNode root, List<Integer> ans){
-        if(root==null){
-            return;
+        List<Integer> inorder = new ArrayList<>();
+        Stack<TreeNode> stack= new Stack<TreeNode>();
+        TreeNode node= root;
+        while(true){
+            if(node!=null){
+                stack.push(node);
+                node= node.left;
+            }
+            //node==null
+            else {
+                if(stack.isEmpty()){
+                    break;
+                }
+                node=stack.pop();
+                inorder.add(node.val);
+                node=node.right;
+            } 
         }
-    inorder(root.left, ans);
-    ans.add(root.val);
-    inorder(root.right, ans);
+        return inorder;
     }
 }
+ //       inorder(root, ans);
+  //      return ans;
+ //   }
+ //   void inorder(TreeNode root, List<Integer> ans){
+ //       if(root==null){
+ //           return;
+  //      }
+  //  inorder(root.left, ans);
+ //   ans.add(root.val);
+ //   inorder(root.right, ans);
+ 
