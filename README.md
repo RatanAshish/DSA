@@ -105,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0022-generate-parentheses](https://github.com/RatanAshish/DSA/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/RatanAshish/DSA/tree/master/0032-longest-valid-parentheses) |
+| [0087-scramble-string](https://github.com/RatanAshish/DSA/tree/master/0087-scramble-string) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/RatanAshish/DSA/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0132-palindrome-partitioning-ii](https://github.com/RatanAshish/DSA/tree/master/0132-palindrome-partitioning-ii) |
 | [0322-coin-change](https://github.com/RatanAshish/DSA/tree/master/0322-coin-change) |
@@ -152,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/RatanAshish/DSA/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/RatanAshish/DSA/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/RatanAshish/DSA/tree/master/0032-longest-valid-parentheses) |
+| [0087-scramble-string](https://github.com/RatanAshish/DSA/tree/master/0087-scramble-string) |
 | [0125-valid-palindrome](https://github.com/RatanAshish/DSA/tree/master/0125-valid-palindrome) |
 | [0132-palindrome-partitioning-ii](https://github.com/RatanAshish/DSA/tree/master/0132-palindrome-partitioning-ii) |
 | [0392-is-subsequence](https://github.com/RatanAshish/DSA/tree/master/0392-is-subsequence) |
