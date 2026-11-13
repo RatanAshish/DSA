@@ -14,20 +14,20 @@
  * }
  */
 class Solution {
+    int res=0;
     public int diameterOfBinaryTree(TreeNode root) {
-        int[] res= new int[1];
-        solve(root,res);
-        return res[0]-1;
+        solve(root);
+        return res-1;
     }
-    static int solve(TreeNode root, int[] res){
+    int solve(TreeNode root){
         if(root==null) return 0;
         //find left and right heigth
-        int l= solve(root.left,res);
-        int r= solve(root.right,res);
+        int l= solve(root.left);
+        int r= solve(root.right);
           //Calculate temporary answer
         int temp= 1+Math.max(l,r);
         int ans= Math.max(temp,1+l+r);
-        res[0]= Math.max(res[0],ans);
+        res= Math.max(res,ans);
         return temp;
     }
 }
