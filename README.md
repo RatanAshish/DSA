@@ -157,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/RatanAshish/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0076-minimum-window-substring](https://github.com/RatanAshish/DSA/tree/master/0076-minimum-window-substring) |
 | [0424-longest-repeating-character-replacement](https://github.com/RatanAshish/DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0904-fruit-into-baskets](https://github.com/RatanAshish/DSA/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/RatanAshish/DSA/tree/master/0930-binary-subarrays-with-sum) |
@@ -176,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/RatanAshish/DSA/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/RatanAshish/DSA/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/RatanAshish/DSA/tree/master/0032-longest-valid-parentheses) |
+| [0076-minimum-window-substring](https://github.com/RatanAshish/DSA/tree/master/0076-minimum-window-substring) |
 | [0087-scramble-string](https://github.com/RatanAshish/DSA/tree/master/0087-scramble-string) |
 | [0125-valid-palindrome](https://github.com/RatanAshish/DSA/tree/master/0125-valid-palindrome) |
 | [0132-palindrome-partitioning-ii](https://github.com/RatanAshish/DSA/tree/master/0132-palindrome-partitioning-ii) |
@@ -407,6 +409,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/RatanAshish/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0076-minimum-window-substring](https://github.com/RatanAshish/DSA/tree/master/0076-minimum-window-substring) |
 | [0424-longest-repeating-character-replacement](https://github.com/RatanAshish/DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0904-fruit-into-baskets](https://github.com/RatanAshish/DSA/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/RatanAshish/DSA/tree/master/0930-binary-subarrays-with-sum) |
